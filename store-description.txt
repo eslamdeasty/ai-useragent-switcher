@@ -1,0 +1,17 @@
+AI User-Agent Switcher — Simulate AI crawler User-Agents (GPTBot, PerplexityBot, CCBot, ClaudeBot…) and test how servers respond.
+
+WHAT THIS EXTENSION DOES
+• Changes the outgoing HTTP User-Agent header so servers see your selected AI UA.
+• Choose from popular AI UAs or browser UAs via a simple popup.
+• Toggle on/off and persist your selection.
+• Manifest V3.
+
+WHO IT'S FOR
+• SEO engineers, developers, and security testers validating bot handling, cloaking, or anti-bot behavior.
+
+VERIFY IT
+• DevTools → Network → Request Headers → User-Agent should match the selection.
+
+PRIVACY
+• No data collection or analytics.
+• Settings stored locally via chrome.storage.sync.

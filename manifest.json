@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "AI User-Agent Switcher",
+  "version": "1.0.0",
+  "description": "Simulate AI crawlers' User-Agents (GPTBot, PerplexityBot, CCBot, ClaudeBot...) via a simple popup.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "permissions": [
+    "storage",
+    "webRequest",
+    "webRequestBlocking"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "action": {
+    "default_title": "AI User-Agent Switcher",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "service_worker.js"
+  }
+}

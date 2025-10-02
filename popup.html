@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI User-Agent Switcher</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h3>AI User-Agent</h3>
+
+    <label for="uaSelect">Choose a User-Agent:</label>
+    <select id="uaSelect"></select>
+
+    <label class="row">
+      <input id="enabled" type="checkbox" />
+      <span>Enable simulation</span>
+    </label>
+
+    <div class="row">
+      <button id="saveBtn">Save</button>
+      <button id="statusBtn">Show current status</button>
+    </div>
+
+    <p id="status" class="status"></p>
+
+    <details style="margin-top:10px;">
+      <summary>Notes</summary>
+      <ul>
+        <li>Header changes apply to outgoing requests. Some sites also check IP/JS challenges.</li>
+        <li><code>navigator.userAgent</code> in page JS won't change; we modify the HTTP header only.</li>
+      </ul>
+    </details>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
